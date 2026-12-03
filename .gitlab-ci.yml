@@ -163,11 +163,6 @@ mariadb_12_3:
   services:
   - mariadb:12.3
 
-mariadb_13_0:
-  <<: *mariadb_configuration
-  services:
-  - mariadb:13.0
-
 mariadb_13_1:
   <<: *mariadb_configuration
   services:

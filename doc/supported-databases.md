@@ -7,7 +7,7 @@ Server.
 | DBMS          | Supported   | Tested continuously      |
 | ------------- | ----------- | ------------------------ |
 | MariaDB 13.1  | yes         | yes                      |
-| MariaDB 13.0  | yes         | yes                      |
+| MariaDB 13.0  | yes         | no (reached end of life) |
 | MariaDB 12.3  | yes         | yes                      |
 | MariaDB 12.2  | yes         | no (reached end of life) |
 | MariaDB 12.1  | yes         | no (reached end of life) |
